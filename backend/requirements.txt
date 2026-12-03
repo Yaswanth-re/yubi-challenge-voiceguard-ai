@@ -1,0 +1,63 @@
+# Web framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+
+# Database
+sqlalchemy==2.0.36
+alembic==1.14.1
+asyncpg==0.30.0
+psycopg2-binary==2.9.10
+
+# Validation
+pydantic==2.10.4
+pydantic-settings==2.7.1
+email-validator==2.2.0
+
+# Authentication
+passlib[bcrypt]==1.7.4
+python-jose[cryptography]==3.3.0
+bcrypt==4.2.1
+
+# Kafka
+confluent-kafka==2.6.1
+
+# Redis
+redis==5.2.1
+
+# AI/ML — lightweight CPU-only stack
+presidio-analyzer==2.2.355
+presidio-anonymizer==2.2.355
+scikit-learn==1.6.0
+spacy==3.8.3
+onnxruntime==1.17.1
+tokenizers==0.21.0
+numpy==1.26.4
+
+# HTTP client
+httpx==0.28.1
+
+# Monitoring
+prometheus-client==0.21.1
+opentelemetry-api==1.29.0
+opentelemetry-sdk==1.29.0
+opentelemetry-instrumentation-fastapi==0.50b0
+
+# Utilities
+python-dateutil==2.9.0.post0
+structlog==24.4.0
+tenacity==9.0.0
+uuid6==2024.7.10
+
+# Testing
+pytest==8.3.4
+pytest-asyncio==0.25.0
+pytest-cov==6.0.0
+factory-boy==3.3.1
+faker==33.3.1
+
+# Load testing
+locust==2.32.4
+
+# PDF generation
+reportlab==4.2.5
